@@ -1,0 +1,116 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0%;
+   
+}
+
+header, footer{
+    color: white;
+    background-color: rgb(46, 87, 221);
+    text-align: center;
+    margin: 0px;
+     margin-bottom: 0;
+}
+
+article>h2, article>p{
+    padding: 5px;
+
+}
+
+h1{
+    padding-top: 20px;
+}
+
+header>p{
+    padding: 20px;
+}
+
+nav{
+    background-color: lightskyblue;
+    text-align: center;
+    padding: 10px;
+
+
+}
+
+a[href= "#ultima-hora"]{
+    color: rgb(132, 2, 253);
+}
+
+a[href = "#tecnologia"]{
+    color: yellow;
+}
+
+a[href = "#esports"]{
+    color: rgb(2, 2, 155);
+}
+
+nav>a{
+    border: 1px solid rgb(4, 131, 250);
+    padding: 5px;
+    margin: 10px;
+}
+
+#noticia-principal{
+    border: 2px solid rgb(2, 120, 255);
+    margin: 10px;
+    padding: 10px;
+}
+
+div{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+}
+
+div.noticia-div{
+    border: 2px solid rgb(2, 120, 255);
+    margin-top: 10px;
+}
+
+#seccion-secundaria .noticia-div:nth-last-child(3)>h4,
+#seccion-secundaria .noticia-div:nth-last-child(3)>p,
+#seccion-secundaria .noticia-div:nth-last-child(3)>a{
+    padding: 10px;
+    
+}
+
+
+ 
+#seccion-secundaria .noticia-div:nth-last-child(2),
+#seccion-secundaria .noticia-div:last-child {
+    background-color: rgba(238, 238, 9, 0.534);
+}
+
+#seccion-secundaria .noticia-div:nth-last-child(2)>h4,
+#seccion-secundaria .noticia-div:nth-last-child(2)>p,
+#seccion-secundaria .noticia-div:nth-last-child(2)>a{
+    padding: 10px;
+    
+}
+
+#seccion-secundaria .noticia-div:last-child>h4,
+#seccion-secundaria .noticia-div:last-child>p,
+#seccion-secundaria .noticia-div:last-child>a{
+    padding: 10px;
+    
+}
+
+footer{
+    padding: 10px;
+     padding-left: 0%;
+}
+.empresa-tech{
+    text-decoration: underline;
+}
+
+h5{
+    padding-left: 0%;
+    text-transform: uppercase;
+    padding-left: 5px;
+}
+
+a[href $= ".com"]{
+    text-decoration: none;
+    border-bottom: 1px dotted #535353;
+}

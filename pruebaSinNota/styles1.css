@@ -1,0 +1,115 @@
+
+
+:root{
+    --color-primario: #0A4A7A;
+    --color-secundario: #008CBA
+}
+
+body{
+    background-color: #f4f4f4;
+}
+
+header h1, header nav{
+    color: white;
+    
+}
+
+header{
+    background-color: var(--color-primario);
+    overflow-y: auto;
+}
+
+h2,h3{
+    color: var(--color-primario);
+}
+
+img{
+    width: 350px;
+
+}
+
+main{
+    width: 65%;
+    float: left;
+}
+
+aside{
+    width: 32%; 
+    float: right;
+
+}
+
+header h1{
+    width: 50%;
+    float: left;
+}
+
+header nav{
+    width: 50%;
+    float: right;
+}
+
+nav li {
+    display: inline-block;
+    color: white;
+}
+
+input{
+    width: 200px;
+    height: 25px;
+    margin-bottom: 4px;
+}
+
+button{
+    width: 200px;
+    height: 25px;
+    color: white;
+    background-color: var(--color-secundario);
+}
+
+article p::first-letter{
+    font-size: 3em;
+    color: var(--color-primario);
+}
+
+section{
+    border-bottom: 10px;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    clear: both; 
+    text-align: center; 
+    padding-top: 10px; 
+    margin-top: 20px; 
+}
+
+
+
+#kioto{
+    float: left;
+}
+
+article{
+    width: 100%;
+    margin-right: 50px;
+    background-color: white;
+}
+
+section{
+    background-color: white;
+}
+
+.autor{
+    border-radius: 50%;
+    width: 20%;
+}
+
+.noruega{
+    float: right;
+}
+
+.kioto{
+    float: left;
+}

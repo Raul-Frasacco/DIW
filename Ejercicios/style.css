@@ -1,0 +1,59 @@
+.eje1{
+    background-color: blue;
+}
+
+.eje1:hover{
+    background-color: green;
+    color: white;
+    transition: 0.4s ease-in-out;
+}
+
+.eje2:hover{
+    opacity: 0.7;
+    transition: 0.5s;
+    transform: scale(1.1);
+    border: 2px solid black;
+}
+
+
+
+.caja1, .caja2, .eje5 {
+  width: 100px;
+  height: 100px;
+  background-color: #ccc;
+
+}
+
+
+
+.eje3:hover .caja1 {
+  background-color: red;
+  transition-delay: 0s;
+}
+
+.eje3:hover .caja2 {
+  background-color: green;
+  transition-delay: 0.3s;
+}
+
+.eje5:hover{
+    background-color: blue;
+    transition-delay: 0.3s;
+    transform: translate(50px, 20px);
+}
+
+
+.eje6{
+    width: 100px;
+}
+
+.eje6:hover{
+   
+    transform: rotate(360deg);
+        transition: 0.5s;
+}
+
+.eje7:hover{
+    transform: rotateX(15deg);
+    transform: rotateY(-10deg);
+}

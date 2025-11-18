@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Columnas</title>
+    <style>
+        body{
+            text-align: justify;
+        }
+        article{
+            columns: 200px;
+            column-gap: 40px;
+            column-rule: 2px solid black;
+        }
+        h1{
+            column-span: all;
+            text-align: center;
+        }
+
+        figure{
+            margin: 0;
+        }
+
+        img{
+            width: 100%;
+            height: auto;
+            break-inside: avoid;
+        }
+    </style>
+</head>
+<body>
+    <article>
+    <h1>Titulares de las noticias</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Modi vel, dolorum porro maxime perferendis ut quis obcaecati, architecto in fuga a aliquam aliquid veritatis quia ab incidunt id voluptas cumque!</p>
+    <figure>
+        <img src="./img/descarga.jfif" alt="Imagen de prueba">
+        <figcaption>Imagen de prueba</figcaption>
+    </figure>
+    <h3>Subtitulo1</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem esse laudantium atque tempora dignissimos cum voluptates, rem voluptas culpa exercitationem suscipit alias enim praesentium fuga, quisquam ipsam expedita ab vitae.</p>
+    <h3>Subtitulo2</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem esse laudantium atque tempora dignissimos cum voluptates, rem voluptas culpa exercitationem suscipit alias enim praesentium fuga, quisquam ipsam expedita ab vitae.</p>
+    </article>
+    
+</body>
+</html>

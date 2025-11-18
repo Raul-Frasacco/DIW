@@ -1,0 +1,86 @@
+:root{
+    --color-blanco: white;
+    --color-morado: purple;
+}
+
+.derecha{
+    float: right;
+
+}
+
+header{
+    background-color: var(--color-blanco);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    overflow: hidden;
+}
+
+.izquierda{
+    float: left;
+}
+
+.logo{
+    float: left;
+    width: 100px;
+}
+
+nav li{
+    display: inline;
+    
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+
+button{
+    background-color: var(--color-morado);
+    color: var(--color-blanco);
+}
+
+.niño{
+    padding: 40px 100px;
+    width: 65%;
+    display: block;
+}
+
+.imagen-niño{
+    position: relative;
+  width: 700px; 
+  height: auto;
+  overflow: visible;
+  float: left;
+  
+}
+
+.olas{
+     position: absolute;
+  width: 80px; /* tamaño más pequeño */
+  top: 80px;     /* ajusta la posición vertical */
+  left: 50px;  
+  background-color: white;
+box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.texto-niño{
+    float: right;
+    position: relative;
+    width: 35%;
+}
+
+.morado{
+    color: var(--color-morado);
+}
+
+.arriba {
+  display: flex;
+  align-items: center; /* Opcional: centra verticalmente */
+  justify-content: space-between; /* Opcional: espacio entre imagen y texto */
+}
+
+.flecha{
+    width: 10px;
+    padding-left: 3px;
+}

@@ -1,0 +1,67 @@
+html{
+    border: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabezera{
+    text-align: center;
+    background-color: #333;
+}
+
+.navegacion ul li{
+    list-style: none;
+}
+
+.navegacion .menu >li {
+    display: inline-block;
+}
+
+.navegacion ul li a{
+   font-weight: bold;
+   text-decoration: none;
+   display: block;
+   padding: 20px;
+   color: white;
+   
+}
+
+.navegacion ul li a:hover{
+    background-color: #555;
+    color: red;
+}
+
+.tiene-submenu{
+    position: relative;
+}
+
+.submenu{
+    display: none;
+    background-color: #333;
+    position: absolute;
+    padding: 0;
+    text-align: left;
+}
+
+.tiene-submenu:hover .submenu{
+    display: block;
+}
+
+.tiene-sub-submenu{
+    position: relative;
+}
+
+.sub-submenu {
+    position: absolute;
+    top: 0;
+    left: 100%; 
+    background-color: #333;
+    padding: 0;
+    text-align: left;
+    display: none;
+}
+
+.tiene-sub-submenu:hover .sub-submenu {
+    display: block;
+}

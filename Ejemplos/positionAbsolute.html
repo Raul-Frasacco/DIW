@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Static</title>
+    <style>
+        div{
+            padding: 20px;
+            margin-bottom: 20px;
+            width: 200px;
+            border-radius: 5px;
+            
+        }
+
+        .div-padre{
+            background-color: aqua;
+            position: relative;
+        }
+        .div-hijo{
+            background-color: pink;
+                position: absolute;
+                top: -35px;
+                left: 10px;
+        }
+
+        .div-tercero{
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <div class="div-padre">Div padre
+    <div class="div-hijo">
+        Div Hijo
+    </div>
+    </div>
+    <div class="div-tercero">Div Tercero</div>
+</body>
+</html>
